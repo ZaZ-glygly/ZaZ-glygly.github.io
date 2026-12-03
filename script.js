@@ -53,7 +53,7 @@ if (screens.length) {
   const swatches = document.querySelectorAll(".sw");
   const markTheme = () => swatches.forEach(s => s.classList.toggle("is-on", (root.dataset.theme || "bleu") === s.dataset.theme));
   swatches.forEach(s => s.addEventListener("click", () => {
-    root.dataset.theme = s.dataset.theme; store.set("zaz-theme", s.dataset.theme); markTheme();
+    root.dataset.theme = s.dataset.theme; store.set("portfolio-theme", s.dataset.theme); markTheme();
   }));
   markTheme();
   const toggle = document.getElementById("motion-toggle");
@@ -64,7 +64,7 @@ if (screens.length) {
   };
   toggle.addEventListener("click", () => {
     const off = root.classList.toggle("no-motion");
-    store.set("zaz-motion", off ? "off" : "on"); markMotion();
+    store.set("portfolio-motion", off ? "off" : "on"); markMotion();
   });
   markMotion();
 }

@@ -116,6 +116,7 @@ body[data-screen="accueil"] .tabs { visibility: hidden; }
 .entries li:first-child { padding-top: 0; }
 .entries strong { font-size: .86rem; font-weight: 600; }
 .entries span { font-size: .8rem; color: #b4bfd1; }
+.entries p { margin: .35rem 0 0; font-size: .76rem; line-height: 1.55; color: var(--muted); }
 .entries em { font-style: normal; font-size: .72rem; color: var(--muted); letter-spacing: .05em; margin-top: .1rem; }
 
 /* Projets */
