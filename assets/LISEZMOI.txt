@@ -1,5 +1,0 @@
-Ajoute ici tes images :
-- photo.jpg : ta photo (portrait, idéalement carré ou vertical). Elle apparaît sur l'accueil, le profil et le contact.
-- covers/NOM-DU-PROJET.jpg : une image de couverture pour chaque carte projet, par exemple covers/cab-rush.jpg.
-Noms des projets : paper-quest, cab-rush, alta-sartoria, head-shot, stage-pij-fresnes, em-media.
-Tant qu'une image est absente, le site affiche un visuel de remplacement.
